@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="header">
+    <h1>🧠 Memory Game</h1>
+    <p class="subtitle">Match all the pairs to win!</p>
+    <div class="stats">
+      <div class="stat-box">
+        <span class="stat-label">Moves</span>
+        <span class="stat-value" id="moves">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Pairs</span>
+        <span class="stat-value" id="pairs">0 / 8</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Time</span>
+        <span class="stat-value" id="timer">0s</span>
+      </div>
+    </div>
+    <button class="btn" onclick="startGame()">🔄 New Game</button>
+  </div>
+
+  <div class="board" id="board"></div>
+
+  <div class="win-screen" id="win-screen">
+    <div class="win-box">
+      <div class="win-emoji">🎉</div>
+      <h2>You Win!</h2>
+      <p id="win-stats"></p>
+      <button class="btn" onclick="startGame()">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
